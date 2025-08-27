@@ -1,8 +1,42 @@
-# React + Vite
+🗂️ Task Manager Frontend (Role-Based Access)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React-based frontend application for a Role-Based Access Control (RBAC) task management system. This project simulates task management with different roles:
 
-Currently, two official plugins are available:
+      Admin: Assign tasks to employees and view all tasks
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+      Employee: View tasks assigned to them and update task status
+
+
+🚀 Features:
+
+=> Admin Role:
+
+    Assign tasks to employees
+
+    View all tasks and statuses
+
+=> Employee Role:
+
+    View tasks assigned to them
+    
+    Update task status (Pending → In Progress → Completed)
+
+=> Role-based UI: Admin and Employee see different dashboards
+
+=> Responsive Design: Works on desktop and mobile
+
+=> Simulated Data: Tasks and user information stored in React state
+
+
+🛠️ Tech Stack:
+
+=> Frontend Framework: React.js
+
+=> Styling: Tailwind CSS
+
+=> Routing: React Router (react-router-dom)
+
+=> Icons: lucide-react
+
+=> State Management: Context API or React state
+
